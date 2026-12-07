@@ -1,0 +1,13 @@
+Proyecto A — metadatos de ejecución
+Fecha de ejecución : 2026-12-06 16:19
+Semilla            : 701 (numpy.random.default_rng)
+Repeticiones B     : 20000
+Tamaños n          : (5, 25, 100)
+Poblaciones        : Normal N(100, 20^2); Exponencial(media = 100)
+Experimento de B   : n = 25, B en (1000, 5000, 20000, 100000)
+Python             : 3.12.10
+NumPy              : 2.5.5
+SciPy              : 1.18.1
+pandas             : 3.1.2
+Matplotlib         : 3.11.2
+Sistema            : Windows 11

@@ -1,0 +1,14 @@
+Proyecto B — metadatos de ejecución
+Fecha de ejecución : 2026-12-06 16:20
+Semilla            : 701 (numpy.random.default_rng)
+Repeticiones B     : 20000
+Población A        : N(100, 20^2), n_A = 10
+Población B        : N(104, 15^2), n_B = 15
+Contraste ítem 4   : Uniforme (sigma = 20) y Exponencial (media = 100), n = 10
+Semillas extra     : 40 (default_rng([701, k]), k = 1..40) para verificar la correlación
+Python             : 3.12.10
+NumPy              : 2.5.5
+SciPy              : 1.18.1
+pandas             : 3.1.2
+Matplotlib         : 3.11.2
+Sistema            : Windows 11

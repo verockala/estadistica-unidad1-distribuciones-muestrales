@@ -1,0 +1,16 @@
+# Material con derechos de autor (libro de texto y diapositivas del profesor): no se publica
+documentacion/
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Office y del sistema
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

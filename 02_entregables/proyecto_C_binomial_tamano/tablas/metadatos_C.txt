@@ -1,0 +1,15 @@
+Proyecto C — metadatos de ejecución
+Fecha de ejecución : 2026-12-06 16:22
+Semilla            : 701 (numpy.random.default_rng)
+Repeticiones B     : 20000
+B diseño de n      : 100000
+Probabilidades p   : (0.02, 0.1, 0.5)
+Tamaños n          : (25, 100, 500)
+Diseño de n        : sigma = 20.0, d = 4.0, nivel = 0.95, z = 1.95996, n real = 96.0365, n = 97
+n verificados      : (40, 60, 80, 90, 96, 97, 100, 120, 140)
+Python             : 3.12.10
+NumPy              : 2.5.5
+SciPy              : 1.18.1
+pandas             : 3.1.2
+Matplotlib         : 3.11.2
+Sistema            : Windows 11
